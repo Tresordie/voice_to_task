@@ -1,2 +1,2 @@
-# voice_to_task
-voice record transcription and summarized to expected text
+# english_learn
+english learn, record and export
